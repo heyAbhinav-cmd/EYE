@@ -1,0 +1,48 @@
+INCIDENTS = [
+    {
+        "id": "INC-001",
+        "createdAt": "2026-03-05T09:50:00Z",
+        "severity": "critical",
+        "title": "Coordinated Credential Attack — CoffeeCommerce-Web",
+        "description": "Multiple correlated alerts indicate a coordinated brute-force + credential stuffing campaign targeting the web application layer.",
+        "alertCount": 4,
+        "alertIds": ["AL-1001", "AL-1002", "AL-1003", "AL-3009"],
+        "status": "investigating",
+        "assignedTo": "user-001",
+        "timeline": [
+            {"timestamp": "2026-03-05T09:50:00Z", "type": "alert_added",   "actorId": "system",   "detail": "Alert AL-1001 clustered into incident"},
+            {"timestamp": "2026-03-05T09:51:00Z", "type": "alert_added",   "actorId": "system",   "detail": "Alert AL-1002 clustered into incident"},
+            {"timestamp": "2026-03-05T09:52:00Z", "type": "assignment",    "actorId": "user-002", "detail": "Assigned to Analyst L2"},
+            {"timestamp": "2026-03-05T09:55:00Z", "type": "status_change", "actorId": "user-001", "detail": "Status changed to investigating"},
+        ],
+    },
+    {
+        "id": "INC-002",
+        "createdAt": "2026-03-05T09:44:00Z",
+        "severity": "high",
+        "title": "Lateral Movement — LLM-Host",
+        "description": "Encoded PowerShell execution and internal port scan from LLM-Host suggest post-compromise lateral movement.",
+        "alertCount": 2,
+        "alertIds": ["AL-2001", "AL-3014"],
+        "status": "open",
+        "assignedTo": None,
+        "timeline": [
+            {"timestamp": "2026-03-05T09:44:00Z", "type": "alert_added", "actorId": "system", "detail": "Alert AL-2001 clustered into incident"},
+            {"timestamp": "2026-03-05T06:56:00Z", "type": "alert_added", "actorId": "system", "detail": "Alert AL-3014 clustered into incident"},
+        ],
+    },
+    {
+        "id": "INC-003",
+        "createdAt": "2026-03-05T09:10:00Z",
+        "severity": "high",
+        "title": "DNS Exfiltration — DB-Primary",
+        "description": "High-volume DNS TXT query activity from database host indicative of data exfiltration via tunnelling.",
+        "alertCount": 1,
+        "alertIds": ["AL-3003"],
+        "status": "open",
+        "assignedTo": None,
+        "timeline": [
+            {"timestamp": "2026-03-05T09:10:00Z", "type": "alert_added", "actorId": "system", "detail": "Alert AL-3003 clustered into incident"},
+        ],
+    },
+]

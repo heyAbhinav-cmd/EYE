@@ -1,0 +1,15 @@
+/* @import must precede @tailwind directives (PostCSS requirement) */
+@import './styles/theme.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: 'Inter', 'JetBrains Mono', system-ui, sans-serif;
+}

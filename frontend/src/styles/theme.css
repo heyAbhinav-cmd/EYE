@@ -1,0 +1,77 @@
+/* EYE Design Tokens — from VISUAL-RULES.md */
+
+:root {
+  /* Base surfaces (layered dark) */
+  --bg-base:      #020408;
+  --bg-panel:     #0b0f15;
+  --bg-hover:     #131821;
+  --bg-elevated:  #1a1f2e;
+
+  /* Threat severity */
+  --critical:     #ff2b2b;
+  --high:         #ff6a00;
+  --medium:       #ffc400;
+  --low:          #4da6ff;
+  --info:         #9aa3b2;
+
+  /* Text */
+  --text-primary:   #e8eaed;
+  --text-secondary: #8b95a5;
+  --text-muted:     #555e6e;
+
+  /* Brand accent */
+  --accent:         #ff2b2b;
+  --accent-glow:    rgba(255, 43, 43, 0.3);
+
+  /* Sidebar */
+  --sidebar-w:      240px;
+  --sidebar-w-sm:   64px;
+  --topbar-h:       56px;
+}
+
+/* Glass card utility */
+.glass-card {
+  background: rgba(20, 20, 25, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* Severity badge utilities */
+.badge-critical { background: rgba(255, 43, 43, 0.15); color: #ff2b2b; }
+.badge-high     { background: rgba(255, 106, 0, 0.15); color: #ff6a00; }
+.badge-medium   { background: rgba(255, 196, 0, 0.15); color: #ffc400; }
+.badge-low      { background: rgba(77, 166, 255, 0.15); color: #4da6ff; }
+.badge-info     { background: rgba(154, 163, 178, 0.15); color: #9aa3b2; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.12); border-radius: 2px; }
+
+/* Light theme overrides */
+[data-theme="light"] {
+  --bg-base:        #f0f2f5;
+  --bg-panel:       #ffffff;
+  --bg-hover:       #e8eaed;
+  --bg-elevated:    #f8f9fa;
+  --text-primary:   #0d1117;
+  --text-secondary: #3c4351;
+  --text-muted:     #8b95a5;
+  --accent:         #c0000a;
+  --accent-glow:    rgba(192, 0, 10, 0.2);
+}
+
+[data-theme="light"] .glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  border-color: rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+[data-theme="light"] ::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+* { box-sizing: border-box; }

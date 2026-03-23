@@ -1,0 +1,38 @@
+NOTIFICATIONS = [
+    {
+        "id": "notif-001",
+        "type": "ALERT",
+        "title": "Critical Alert: Brute Force on CoffeeCommerce-Web",
+        "message": "Suricata detected 1,847 failed logins",
+        "timestamp": "2026-03-05T09:58:00Z",
+        "read": False,
+        "targetId": "AL-1001",
+    },
+    {
+        "id": "notif-002",
+        "type": "ALERT",
+        "title": "New login from unknown IP: 185.220.x.x",
+        "message": "Login attempt outside known geolocations",
+        "timestamp": "2026-03-05T09:29:00Z",
+        "read": False,
+        "targetId": None,
+    },
+    {
+        "id": "notif-003",
+        "type": "INCIDENT",
+        "title": "DECOY-02 Honeypot triggered",
+        "message": "Canary token accessed from 185.220.101.45",
+        "timestamp": "2026-03-05T09:22:00Z",
+        "read": False,
+        "targetId": "INC-001",
+    },
+    {
+        "id": "notif-004",
+        "type": "SYSTEM",
+        "title": "FW-01 rule updated by Admin",
+        "message": "Firewall policy updated by user-001",
+        "timestamp": "2026-03-05T08:37:00Z",
+        "read": True,
+        "targetId": None,
+    },
+]
